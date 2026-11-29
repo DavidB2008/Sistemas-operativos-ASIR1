@@ -257,3 +257,14 @@ Comprueba que la carpeta de destino existe y que tienes permiso para escribir. S
 * [Microsoft Learn: CMD](https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/cmd)
 * [Microsoft Learn: HELP](https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/help)
 * [Microsoft Learn: CD](https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/cd)
+
+## 17. Recursos adicionales: CMD y Windows CLI
+
+Estas herramientas y guías complementan los comandos explicados arriba. Se pueden utilizar como referencia para consultar sintaxis, practicar y aprender más opciones de la terminal de Windows.
+
+* [CMD Master (español)](https://cmdmaster.org/es) — recurso para consultar y practicar comandos de CMD.
+* [Windows CLI — guía en español](https://windows-cli.arnost.org/es) — documentación de referencia de la línea de comandos de Windows.
+* [Windows Terminal — herramientas](https://miguelacm.es/tools/windows-terminal) — página de herramientas y recursos relacionados con Windows Terminal.
+* [Curso de básico a avanzado de Batch (YouTube)](https://youtube.com/playlist?list=PLqGi5oRWZ2EmhTnunkS1IhKU_JkmdYwqt\&si=qepm8AXp4nhfEG-_) — playlist que **ya está enlazada** en la página _Curso de básico a avanzado de batch_, así que no se duplica.
+
+Se recomienda utilizar estos recursos como apoyo y probar los comandos en una máquina virtual o entorno de prácticas, especialmente cuando puedan borrar datos o cambiar la configuración del sistema.
