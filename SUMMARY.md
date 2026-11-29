@@ -27,3 +27,7 @@
       * [Comprobante.txt](teoria-de-sistemas-operativos/ra2/script-de-batch/comprobante.txt.md)
       * [Script de calculadora](teoria-de-sistemas-operativos/ra2/script-de-batch/script-de-calculadora.md)
       * [Script de borrado de archivos temporales](teoria-de-sistemas-operativos/ra2/script-de-batch/script-de-borrado-de-archivos-temporales.md)
+      * [Actividades](teoria-de-sistemas-operativos/ra2/script-de-batch/actividades/README.md)
+        * [M369A3 - Virtualización](teoria-de-sistemas-operativos/ra2/script-de-batch/actividades/m369a3-virtualizacion.md)
+        * [Distribuciones de Linux de la clase](teoria-de-sistemas-operativos/ra2/script-de-batch/actividades/distribuciones-de-linux-de-la-clase.md)
+        * [M369A4 - Trabajo en clase de comandos MSDOS](teoria-de-sistemas-operativos/ra2/script-de-batch/actividades/m369a4-trabajo-en-clase-de-comandos-msdos.md)
